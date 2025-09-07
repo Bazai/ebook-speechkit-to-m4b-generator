@@ -1,0 +1,13 @@
+[project]
+name = "ebook2text"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.13.5",
+    "ebooklib>=0.19",
+    "lxml>=6.0.1",
+    "yandex-speechkit",
+    "pydub>=0.25.1",
+]
